@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veterinární klinika Bohnice — MVDr. Jan Šíma | TROJAVET s.r.o.</title>
+  <meta name="description" content="Veterinární ordinace pro psy, kočky a malá zvířata v Praze 8 – Bohnicích (Pomořanská 489). Pečlivá veterinární péče, parkování v areálu, pohotovost na telefonu." />
+  <meta name="keywords" content="veterinární ordinace, veterina Bohnice, MVDr. Jan Šíma, TROJAVET, Praha 8, Pomořanská" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232D4A36'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F6F5F0',
+            surface: '#FFFFFF',
+            sageband: '#ECEEE6',
+            ink: '#1A241C',
+            muted: '#526155',
+            brand: '#2D4A36',
+            brandhover: '#223929',
+            eucalyptus: '#5C7C5E',
+            borderline: '#E3E5DC',
+            urgentbg: '#FDF3EC',
+            urgenttext: '#9A4A1F',
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F6F5F0;
+      color: #1A241C;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-display {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .card-surface {
+      background-color: #FFFFFF;
+      border: 1px solid #E3E5DC;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Veterinární klinika Bohnice — MVDr. Jan Šíma",
+      "legalName": "TROJAVET s.r.o.",
+      "description": "Veterinární ordinace pro psy, kočky a malá zvířata v Praze 8 – Bohnicích.",
+      "telephone": "+420283850672",
+      "email": "vet.osetrovna.pom@seznam.cz",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pomořanská 489",
+        "addressLocality": "Praha 8 - Bohnice",
+        "postalCode": "181 00",
+        "addressCountry": "CZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.1259864,
+        "longitude": 14.4118449
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "11:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "14:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "11:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "354"
+      }
+    }
+  </script>
+</head>
+<body class="bg-canvas text-ink selection:bg-brand selection:text-white">
+
+  <!-- Top Utility Strip -->
+  <div class="bg-brand text-white/95 text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <a href="#kontakt" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <svg class="w-3.5 h-3.5 text-white/80 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          <span>Pomořanská 489, Praha 8 – Bohnice</span>
+        </a>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-white/80">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 10l2-4h10l2 4v7a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H8v1a1 1 0 01-1 1H6a1 1 0 01-1-1v-7z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg>
+          <span>Parkování v areálu (vjezd z Krynické)</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4 tabular-nums">
+        <a href="tel:+420283850672" class="inline-flex items-center gap-1.5 font-semibold text-white hover:underline">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>+420 283 850 672</span>
+        </a>
+        <a href="tel:+420777305437" class="hidden sm:inline-flex items-center gap-1 text-white/85 hover:text-white">
+          <span>Pohotovost:</span>
+          <span class="font-medium">+420 777 305 437</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-canvas/95 backdrop-blur border-b border-borderline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center shrink-0 shadow-sm group-hover:bg-brandhover transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="font-display font-semibold text-base sm:text-lg text-ink">Veterina Bohnice</div>
+          <div class="text-xs text-muted">MVDr. Jan Šíma · TROJAVET s.r.o.</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-muted" aria-label="Hlavní navigace">
+        <a href="#sluzby" class="hover:text-ink transition-colors">Služby</a>
+        <a href="#hodiny" class="hover:text-ink transition-colors">Ordinační hodiny</a>
+        <a href="#rozpis" class="hover:text-ink transition-colors">Rozpis lékařů</a>
+        <a href="#tym" class="hover:text-ink transition-colors">Náš tým</a>
+        <a href="#kontakt" class="hover:text-ink transition-colors">Kontakt</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="tel:+420283850672" class="hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brandhover text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-colors shadow-sm tabular-nums">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>Zavolat do ordinace</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl border border-borderline bg-surface text-ink hover:bg-sageband transition-colors" aria-label="Otevřít menu" aria-expanded="false">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-borderline bg-surface px-4 py-4 space-y-2">
+      <a href="#sluzby" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-sageband">Služby</a>
+      <a href="#hodiny" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-sageband">Ordinační hodiny</a>
+      <a href="#rozpis" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-sageband">Rozpis lékařů</a>
+      <a href="#tym" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-sageband">Náš tým</a>
+      <a href="#kontakt" class="block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-sageband">Kontakt &amp; Parkování</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="tel:+420283850672" class="w-full text-center bg-brand text-white text-sm font-semibold px-4 py-2.5 rounded-xl tabular-nums">Zavolat: +420 283 850 672</a>
+        <a href="tel:+420777305437" class="w-full text-center bg-urgentbg text-urgenttext text-sm font-semibold px-4 py-2.5 rounded-xl tabular-nums">Pohotovost: +420 777 305 437</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="py-10 sm:py-16 lg:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Left Copy & Live Status -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-borderline text-xs sm:text-sm font-medium text-ink shadow-sm">
+            <span class="text-amber-500" aria-hidden="true">★★★★★</span>
+            <span class="tabular-nums font-semibold">4,9</span>
+            <span class="text-muted">na základě 354 recenzí na Google</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.25rem] font-medium text-ink leading-[1.12]">
+            Klidná a pečlivá veterinární péče v srdci Bohnic
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+            Veterinární ordinace pro psy, kočky a malá zvířata pod vedením <strong class="font-semibold text-ink">MVDr. Jana Šímy</strong>. Srozumitelná komunikace, šetrný přístup a pohodlné parkování přímo v areálu kliniky.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="tel:+420283850672" class="inline-flex items-center justify-center gap-2.5 bg-brand hover:bg-brandhover text-white font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-sm tabular-nums">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <span>Zavolat: +420 283 850 672</span>
+            </a>
+            <a href="#rozpis" class="inline-flex items-center justify-center gap-2 bg-surface hover:bg-sageband text-ink font-semibold px-6 py-3.5 rounded-xl border border-borderline transition-colors">
+              <span>Rozpis lékařů</span>
+              <svg class="w-4 h-4 text-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3"/></svg>
+            </a>
+          </div>
+
+          <!-- Signature Widget: Live Clinic Status & Today's Doctor -->
+          <div class="card-surface rounded-2xl p-4 sm:p-5 shadow-sm max-w-xl">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <span id="live-status-dot" class="w-2.5 h-2.5 rounded-full bg-eucalyptus shrink-0"></span>
+                  <span id="live-status-label" class="text-sm font-semibold text-ink">Načítání aktuálního stavu…</span>
+                </div>
+                <p id="live-status-sub" class="text-xs sm:text-sm text-muted tabular-nums">Ordinační doba Po–Pá 9:00–11:00 a 14:00–19:00</p>
+              </div>
+              <div class="sm:text-right border-t sm:border-t-0 sm:border-l border-borderline pt-2.5 sm:pt-0 sm:pl-4">
+                <div class="text-[11px] uppercase tracking-wider font-semibold text-muted">Dnes ordinuje</div>
+                <div id="today-doctor" class="text-sm font-semibold text-brand mt-0.5">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Placeholder -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden border border-borderline bg-surface shadow-md flex flex-col">
+            <div class="bg-[#EAECE4] p-6 sm:p-8 aspect-[4/3] lg:aspect-[4/3.6] flex items-center justify-center">
+              <div class="w-full h-full rounded-2xl border-2 border-dashed border-[#C2CBB9] flex flex-col items-center justify-center text-center px-6 py-8">
+                <div class="w-12 h-12 rounded-2xl bg-surface/80 border border-borderline flex items-center justify-center text-eucalyptus mb-4">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z"/>
+                  </svg>
+                </div>
+                <div class="font-display text-lg sm:text-xl font-medium text-ink">Prostor pro fotografii kliniky</div>
+                <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-xs leading-relaxed">
+                  Zde doplníme vaši skutečnou fotografii ordinace nebo týmu
+                </p>
+              </div>
+            </div>
+            <div class="bg-surface border-t border-borderline px-5 py-4 flex flex-col gap-1.5">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold text-brand">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 10l2-4h10l2 4v7a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H8v1a1 1 0 01-1 1H6a1 1 0 01-1-1v-7z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg>
+                <span>Vyhrazené parkování zdarma v areálu</span>
+              </div>
+              <p class="text-sm text-muted font-medium">Pomořanská 489, Praha 8 · vjezd z ulice Krynická</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opening Hours & After-Hours Urgent Care -->
+    <section id="hodiny" class="py-12 sm:py-16 bg-sageband border-y border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+          <!-- Hours Table -->
+          <div class="lg:col-span-7 card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+                <h2 class="font-display text-2xl sm:text-3xl font-medium text-ink">Ordinační hodiny</h2>
+                <span class="text-xs font-semibold uppercase tracking-wider text-brand bg-sageband px-3 py-1 rounded-full">Bez nutnosti registrace</span>
+              </div>
+
+              <div class="divide-y divide-borderline text-sm sm:text-base tabular-nums">
+                <div class="py-3 flex items-center justify-between gap-4">
+                  <span class="font-medium text-ink">Pondělí – Pátek (dopoledne)</span>
+                  <span class="font-semibold text-ink">9:00 – 11:00</span>
+                </div>
+                <div class="py-3 px-3 -mx-3 rounded-lg bg-urgentbg/70 flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-medium text-urgenttext">Po–Pá operační pauza</span>
+                  <span class="font-semibold text-urgenttext">11:00 – 14:00 · klienty nepřijímáme</span>
+                </div>
+                <div class="py-3 flex items-center justify-between gap-4">
+                  <span class="font-medium text-ink">Pondělí – Pátek (odpoledne)</span>
+                  <span class="font-semibold text-ink">14:00 – 19:00</span>
+                </div>
+                <div class="py-3 flex items-center justify-between gap-4">
+                  <span class="font-medium text-ink">Sobota</span>
+                  <span class="font-semibold text-ink">8:00 – 11:00</span>
+                </div>
+                <div class="py-3 flex items-center justify-between gap-4 text-muted">
+                  <span>Neděle</span>
+                  <span class="font-medium">Zavřeno</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-muted mt-5 pt-4 border-t border-borderline">
+              V době od <strong class="text-ink">11:00 do 14:00</strong> se lékaři plně věnují plánovaným operačním zákrokům, proto v tomto čase běžné pacienty nepřijímáme.
+            </p>
+          </div>
+
+          <!-- Urgent / After-hours Card -->
+          <div class="lg:col-span-5 rounded-2xl p-6 sm:p-8 bg-urgentbg border border-[#EED6C4] flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/80 text-urgenttext text-xs font-semibold uppercase tracking-wider">
+                <span class="w-2 h-2 rounded-full bg-urgenttext"></span>
+                <span>Mimo ordinační hodiny</span>
+              </div>
+
+              <h3 class="font-display text-2xl sm:text-[1.75rem] font-medium text-ink leading-snug">
+                Akutní ošetření po telefonické domluvě
+              </h3>
+
+              <p class="text-sm sm:text-base text-muted leading-relaxed">
+                Pokud váš mazlíček potřebuje pomoc mimo běžné ordinační hodiny, zavolejte prosím předem přímo MVDr. Janu Šímovi a domluvte se na přijetí.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-[#EED6C4] space-y-3">
+              <a href="tel:+420777305437" class="w-full inline-flex items-center justify-center gap-2.5 bg-urgenttext hover:bg-[#7F3B17] text-white font-semibold px-5 py-3.5 rounded-xl transition-colors shadow-sm tabular-nums">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                <span>+420 777 305 437 (MVDr. Šíma)</span>
+              </a>
+              <p class="text-xs text-urgenttext/90 text-center">Pro běžné dotazy během ordinační doby volejte <a href="tel:+420283850672" class="underline font-semibold tabular-nums">+420 283 850 672</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="sluzby" class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-2">Veterinární ordinace</div>
+          <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink">Péče o psy, kočky a malá zvířata</h2>
+          <p class="text-muted mt-3 text-base sm:text-lg leading-relaxed">
+            Komplexní ordinace pro každodenní prevenci, léčbu i plánované zákroky v klidném prostředí bez zbytečného stresu.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Card 1 -->
+          <article class="card-surface rounded-2xl overflow-hidden flex flex-col sm:flex-row">
+            <div class="sm:w-44 min-h-[150px] sm:min-h-full shrink-0 bg-[#EAECE4] p-3 flex items-center justify-center">
+              <div class="w-full h-full min-h-[126px] rounded-xl border border-dashed border-[#C2CBB9] flex flex-col items-center justify-center text-center px-3 py-4">
+                <svg class="w-5 h-5 text-eucalyptus mb-1.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
+                </svg>
+                <span class="text-xs font-medium text-muted">Foto ordinace</span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-xl font-medium text-ink">Preventivní péče a očkování</h3>
+                <p class="text-sm text-muted mt-2 leading-relaxed">
+                  Pravidelné prohlídky, vakcinace psů, koček a drobných savců, odčervení, ochrana proti parazitům i vystavení cestovních pasů.
+                </p>
+              </div>
+              <div class="mt-4 text-xs font-semibold text-brand">Pro psy, kočky i malá zvířata</div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card-surface rounded-2xl overflow-hidden flex flex-col sm:flex-row">
+            <div class="sm:w-44 min-h-[150px] sm:min-h-full shrink-0 bg-[#EAECE4] p-3 flex items-center justify-center">
+              <div class="w-full h-full min-h-[126px] rounded-xl border border-dashed border-[#C2CBB9] flex flex-col items-center justify-center text-center px-3 py-4">
+                <svg class="w-5 h-5 text-eucalyptus mb-1.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
+                </svg>
+                <span class="text-xs font-medium text-muted">Foto vyšetření</span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-xl font-medium text-ink">Interní medicína a diagnostika</h3>
+                <p class="text-sm text-muted mt-2 leading-relaxed">
+                  Pečlivé klinické vyšetření při akutních i chronických potížích, odběry a srozumitelné vysvětlení dalšího postupu léčby.
+                </p>
+              </div>
+              <div class="mt-4 text-xs font-semibold text-brand">Individuální a šetrný přístup</div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card-surface rounded-2xl overflow-hidden flex flex-col sm:flex-row">
+            <div class="sm:w-44 min-h-[150px] sm:min-h-full shrink-0 bg-[#EAECE4] p-3 flex items-center justify-center">
+              <div class="w-full h-full min-h-[126px] rounded-xl border border-dashed border-[#C2CBB9] flex flex-col items-center justify-center text-center px-3 py-4">
+                <svg class="w-5 h-5 text-eucalyptus mb-1.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
+                </svg>
+                <span class="text-xs font-medium text-muted">Foto zázemí</span>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-xl font-medium text-ink">Chirurgické zákroky</h3>
+                <p class="text-sm text-muted mt-2 leading-relaxed">
+                  Plánované operace probíhají v klidu během vyhrazené polední operační pauzy (11:00–14:00) bez ruchu běžné čekárny.
+                </p>
+              </div>
+              <div class="mt-4 text-xs font-semibold text-brand">Vyhrazený čas 11:00 – 14:00</div>
+            </div>
+          </article>
+
+          <!-- Card 4: Real Centralni evidence psu -->
+          <article class="card-surface rounded-2xl p-6 flex flex-col justify-between bg-[#FAF9F5]">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-brand bg-sageband px-2.5 py-1 rounded-md mb-3">
+                Důležité pro chovatele
+              </div>
+              <h3 class="font-display text-xl font-medium text-ink">Čipování a Centrální evidence psů</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Označení mikročipem a kompletní přehled pro chovatele, jak funguje povinná registrace a zápis do Centrální evidence psů.
+              </p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2.5">
+              <button type="button" data-poster="assets/centralni_evidence1.jpg" data-title="Centrální evidence psů – důležité informace pro chovatele" class="poster-trigger inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand bg-surface hover:bg-sageband border border-borderline px-3.5 py-2 rounded-lg transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
+                <span>Informace pro chovatele</span>
+              </button>
+              <button type="button" data-poster="assets/centralni_evidence2.jpg" data-title="Centrální evidence psů – Jak funguje zápis, snadno ve 3 krocích" class="poster-trigger inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand bg-surface hover:bg-sageband border border-borderline px-3.5 py-2 rounded-lg transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span>Zápis ve 3 krocích</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Vets Section -->
+    <section id="tym" class="py-14 sm:py-20 bg-sageband border-y border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div class="max-w-xl">
+            <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-2">Náš tým lékařů</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink">Zkušení lékaři v ordinaci Bohnice</h2>
+          </div>
+          <a href="#rozpis" class="text-sm font-semibold text-brand hover:underline inline-flex items-center gap-1">
+            <span>Podívat se, kdy který lékař ordinuje</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card-surface rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand text-white flex items-center justify-center font-display text-lg font-medium">
+              JŠ
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-medium text-ink">MVDr. Jan Šíma</h3>
+              <p class="text-sm font-medium text-brand mt-0.5">Vedoucí veterinární lékař</p>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Jednatel a provozovatel společnosti TROJAVET s.r.o. a kontaktní lékař pro urgentní případy mimo ordinační hodiny.
+            </p>
+          </div>
+
+          <div class="card-surface rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-eucalyptus text-white flex items-center justify-center font-display text-lg font-medium">
+              ZR
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-medium text-ink">MVDr. Zuzana Richterová</h3>
+              <p class="text-sm font-medium text-brand mt-0.5">Veterinární lékařka</p>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Pravidelné ordinační služby v průběhu týdne i sobotní dopoledne v bohnické ordinaci.
+            </p>
+          </div>
+
+          <div class="card-surface rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-eucalyptus text-white flex items-center justify-center font-display text-lg font-medium">
+              AK
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-medium text-ink">MVDr. Adriana Kopecká</h3>
+              <p class="text-sm font-medium text-brand mt-0.5">Veterinární lékařka</p>
+            </div>
+            <p class="text-sm text-muted leading-relaxed">
+              Léčebná a preventivní péče pro psy, kočky a malá zvířata v pravidelných směnách během týdne.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Doctor Shift Schedule (Signature Element 2) -->
+    <section id="rozpis" class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-2">Aktuální rozpis</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink">Rozpis služeb lékařů</h2>
+            <p class="text-muted mt-2 text-sm sm:text-base">Vyfiltrujte si konkrétního lékaře nebo přepněte měsíc.</p>
+          </div>
+
+          <!-- Controls -->
+          <div class="flex flex-col sm:flex-row flex-wrap gap-3">
+            <!-- Month Switcher -->
+            <div class="inline-flex p-1 rounded-xl bg-sageband border border-borderline" role="tablist" aria-label="Výběr měsíce">
+              <button type="button" data-month="2026-12" class="month-tab px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-surface text-ink shadow-sm">
+                Prosinec 2026
+              </button>
+              <button type="button" data-month="2027-01" class="month-tab px-4 py-2 rounded-lg text-sm font-semibold transition-colors text-muted hover:text-ink">
+                Leden 2027
+              </button>
+            </div>
+
+            <!-- Doctor Filter -->
+            <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtr podle lékaře">
+              <button type="button" data-doctor="all" class="doc-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand bg-brand text-white transition-colors">Všichni</button>
+              <button type="button" data-doctor="Šíma" class="doc-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-borderline bg-surface text-ink hover:bg-sageband transition-colors">MVDr. Šíma</button>
+              <button type="button" data-doctor="Richterová" class="doc-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-borderline bg-surface text-ink hover:bg-sageband transition-colors">MVDr. Richterová</button>
+              <button type="button" data-doctor="Kopecká" class="doc-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-borderline bg-surface text-ink hover:bg-sageband transition-colors">MVDr. Kopecká</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-surface rounded-2xl overflow-hidden shadow-sm">
+          <div class="grid grid-cols-12 bg-sageband/70 border-b border-borderline px-4 sm:px-6 py-3 text-xs font-semibold uppercase tracking-wider text-muted">
+            <div class="col-span-5 sm:col-span-4">Datum</div>
+            <div class="col-span-7 sm:col-span-8">Službu konající lékař</div>
+          </div>
+          <div id="schedule-list" class="divide-y divide-borderline text-sm sm:text-base tabular-nums">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & Trust -->
+    <section class="py-14 sm:py-20 bg-sageband border-y border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-2">Důvěra majitelů z Bohnic a okolí</div>
+            <h2 class="font-display text-3xl sm:text-4xl font-medium text-ink">Hodnocení 4,9 z 5 na Google</h2>
+            <p class="text-muted mt-2 text-base">Více než 354 ověřených hodnocení od majitelů psů, koček a drobných zvířat.</p>
+          </div>
+          <a href="https://www.google.com/maps/search/MVDr.+Jan+%C5%A0%C3%ADma+Pomo%C5%99ansk%C3%A1+489+Praha+8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-surface hover:bg-canvas text-ink font-semibold text-sm px-4 py-2.5 rounded-xl border border-borderline transition-colors shrink-0">
+            <span>Zobrazit recenze na Google</span>
+            <svg class="w-4 h-4 text-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card-surface rounded-2xl p-6 space-y-3">
+            <div class="text-amber-500 text-sm" aria-label="5 z 5 hvězdiček">★★★★★</div>
+            <h3 class="font-display text-lg font-medium text-ink">Lidský a empatický přístup</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Majitelé nejčastěji oceňují klidné a laskavé zacházení pana doktora, lékařek i sestřiček s každým zvířecím pacientem.
+            </p>
+          </div>
+
+          <div class="card-surface rounded-2xl p-6 space-y-3">
+            <div class="text-amber-500 text-sm" aria-label="5 z 5 hvězdiček">★★★★★</div>
+            <h3 class="font-display text-lg font-medium text-ink">Pečlivost a jasné vysvětlení</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Klienti vyzdvihují důkladná vyšetření i srozumitelné vysvětlení diagnózy, možností léčby a další péče doma.
+            </p>
+          </div>
+
+          <div class="card-surface rounded-2xl p-6 space-y-3">
+            <div class="text-amber-500 text-sm" aria-label="5 z 5 hvězdiček">★★★★★</div>
+            <h3 class="font-display text-lg font-medium text-ink">Klidná ordinace a férové ceny</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Příjemná atmosféra bez zbytečného shonu, rozumné cenové relace a pohodlné zaparkování přímo v areálu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Free Parking & Map -->
+    <section id="kontakt" class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 card-surface rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-2">Kontakt &amp; Kudy k nám</div>
+              <h2 class="font-display text-3xl font-medium text-ink">Provozovna Praha-Bohnice</h2>
+            </div>
+
+            <div class="space-y-4 text-sm sm:text-base">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                <div>
+                  <div class="font-semibold text-ink">Pomořanská 489, 181 00 Praha 8</div>
+                  <a href="https://mapy.cz/zakladni?x=14.4118449&y=50.1259864&z=17&source=addr&id=11529252" target="_blank" rel="noopener noreferrer" class="text-sm text-brand font-medium hover:underline">Otevřít na Mapy.cz →</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-sageband border border-borderline">
+                <svg class="w-5 h-5 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 10l2-4h10l2 4v7a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H8v1a1 1 0 01-1 1H6a1 1 0 01-1-1v-7z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg>
+                <div class="text-sm">
+                  <div class="font-semibold text-ink">Vyhrazené parkoviště přímo v areálu</div>
+                  <div class="text-muted">Vjezd z ulice <strong class="text-ink font-medium">Krynická</strong>.</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 tabular-nums">
+                <svg class="w-5 h-5 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                <div class="space-y-1">
+                  <div>
+                    <div class="text-xs text-muted">Telefon do ordinace</div>
+                    <a href="tel:+420283850672" class="font-semibold text-lg text-ink hover:text-brand">+420 283 850 672</a>
+                  </div>
+                  <div>
+                    <div class="text-xs text-muted">Pohotovost mimo ordinační hodiny (po domluvě)</div>
+                    <a href="tel:+420777305437" class="font-semibold text-urgenttext hover:underline">+420 777 305 437</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                <div>
+                  <div class="text-xs text-muted">E-mail</div>
+                  <a href="mailto:vet.osetrovna.pom@seznam.cz" class="font-medium text-ink hover:text-brand break-all">vet.osetrovna.pom@seznam.cz</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Embed -->
+        <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-borderline bg-sageband min-h-[340px] lg:min-h-full shadow-sm">
+          <iframe
+            title="Mapa: Veterinární klinika Bohnice, Pomořanská 489, Praha 8"
+            src="https://maps.google.com/maps?q=Pomo%C5%99ansk%C3%A1%20489%2C%20181%2000%20Praha%208&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[360px] border-0"
+            loading="eager"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026 Operation & Relocation Search Notice -->
+    <section class="pb-14 sm:pb-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-2xl border border-borderline bg-surface p-6 sm:p-8 flex flex-col md:flex-row md:items-start gap-5">
+          <div class="w-10 h-10 rounded-xl bg-sageband text-brand flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z"/></svg>
+          </div>
+          <div class="space-y-2 text-sm text-muted">
+            <h3 class="font-display text-lg font-medium text-ink">Informace k provozu v objektu Pomořanská</h3>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>Provoz kliniky v objektu Pomořanská máme přislíben i na rok 2026.</li>
+              <li>Stále hledáme vhodný objekt k přestěhování kliniky v následujícím roce.</li>
+              <li>Ideálním objektem je přízemní bezbariérový prostor o rozloze cca 100–150 m² k dlouhodobému pronájmu nebo koupi.</li>
+            </ul>
+            <p class="pt-1 text-ink font-medium">Děkujeme za projevenou důvěru a těšíme se na pokračující spolupráci.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-white/85 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row justify-between gap-6 text-sm">
+      <div class="space-y-1.5">
+        <div class="font-display text-lg font-medium text-white">Veterinární klinika Bohnice — TROJAVET s.r.o.</div>
+        <p class="text-white/70">Provozovna: Pomořanská 489, 181 00 Praha 8 · Tel.: +420 283 850 672</p>
+      </div>
+      <div class="md:text-right text-xs text-white/70 space-y-1 tabular-nums">
+        <div class="font-semibold text-white/90">Sídlo společnosti: TROJAVET s.r.o.</div>
+        <div>Roháčova 281/29, 397 01 Písek</div>
+        <div>IČ: 02636069 · DIČ: CZ02636069</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Centralni evidence psu JPG sheets -->
+  <div id="poster-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+    <div class="bg-surface rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-borderline">
+        <h3 id="poster-modal-title" class="font-display text-base sm:text-lg font-medium text-ink"></h3>
+        <button id="poster-modal-close" type="button" class="p-2 rounded-lg text-muted hover:text-ink hover:bg-sageband transition-colors" aria-label="Zavřít">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-4 overflow-auto bg-canvas flex justify-center">
+        <img id="poster-modal-img" src="" alt="" class="max-w-full h-auto rounded-lg border border-borderline" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Exact doctor duty roster from veterinabohnice.cz/rozpis_sluzeb.html
+    const ROSTER_DATA = {
+      '2026-12': [
+        { day: 1, label: '1.12. úterý', text: 'MVDr. Jan Šíma' },
+        { day: 2, label: '2.12. středa', text: '9–11 hod. MVDr. Zuzana Richterová\n14–19 hod. MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 3, label: '3.12. čtvrtek', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 4, label: '4.12. pátek', text: 'MVDr. Zuzana Richterová' },
+        { day: 5, label: '5.12. sobota', text: 'MVDr. Zuzana Richterová' },
+        { day: 6, label: '6.12. neděle', text: 'zavřeno', closed: true },
+        { day: 7, label: '7.12. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 8, label: '8.12. úterý', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 9, label: '9.12. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 10, label: '10.12. čtvrtek', text: 'MVDr. Zuzana Richterová' },
+        { day: 11, label: '11.12. pátek', text: 'MVDr. Jan Šíma' },
+        { day: 12, label: '12.12. sobota', text: 'MVDr. Jan Šíma' },
+        { day: 13, label: '13.12. neděle', text: 'zavřeno', closed: true },
+        { day: 14, label: '14.12. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 15, label: '15.12. úterý', text: '9–11 hod. MVDr. Zuzana Richterová\n14–19 hod. MVDr. Jan Šíma' },
+        { day: 16, label: '16.12. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 17, label: '17.12. čtvrtek', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 18, label: '18.12. pátek', text: 'MVDr. Zuzana Richterová' },
+        { day: 19, label: '19.12. sobota', text: 'MVDr. Adriana Kopecká' },
+        { day: 20, label: '20.12. neděle', text: 'zavřeno', closed: true },
+        { day: 21, label: '21.12. pondělí', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 22, label: '22.12. úterý', text: 'MVDr. Zuzana Richterová' },
+        { day: 23, label: '23.12. středa', text: '9–11 hod. MVDr. Zuzana Richterová\n14–16 hod. MVDr. Jan Šíma' },
+        { day: 24, label: '24.12. čtvrtek', text: 'státní svátek – zavřeno', closed: true },
+        { day: 25, label: '25.12. pátek', text: 'státní svátek – zavřeno', closed: true },
+        { day: 26, label: '26.12. sobota', text: 'státní svátek – zavřeno', closed: true },
+        { day: 27, label: '27.12. neděle', text: 'zavřeno', closed: true },
+        { day: 28, label: '28.12. pondělí', text: 'MVDr. Jan Šíma' },
+        { day: 29, label: '29.12. úterý', text: 'MVDr. Adriana Kopecká' },
+        { day: 30, label: '30.12. středa', text: 'MVDr. Jan Šíma' },
+        { day: 31, label: '31.12. čtvrtek', text: 'zavřeno', closed: true }
+      ],
+      '2027-01': [
+        { day: 1, label: '1.1. pátek', text: 'zavřeno', closed: true },
+        { day: 2, label: '2.1. sobota', text: 'zavřeno', closed: true },
+        { day: 3, label: '3.1. neděle', text: 'zavřeno', closed: true },
+        { day: 4, label: '4.1. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 5, label: '5.1. úterý', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 6, label: '6.1. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 7, label: '7.1. čtvrtek', text: 'MVDr. Zuzana Richterová' },
+        { day: 8, label: '8.1. pátek', text: 'MVDr. Jan Šíma' },
+        { day: 9, label: '9.1. sobota', text: 'MVDr. Jan Šíma' },
+        { day: 10, label: '10.1. neděle', text: 'zavřeno', closed: true },
+        { day: 11, label: '11.1. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 12, label: '12.1. úterý', text: '9–11 hod. MVDr. Zuzana Richterová\n14–19 hod. MVDr. Jan Šíma' },
+        { day: 13, label: '13.1. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 14, label: '14.1. čtvrtek', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 15, label: '15.1. pátek', text: 'MVDr. Zuzana Richterová' },
+        { day: 16, label: '16.1. sobota', text: 'MVDr. Zuzana Richterová' },
+        { day: 17, label: '17.1. neděle', text: 'zavřeno', closed: true },
+        { day: 18, label: '18.1. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 19, label: '19.1. úterý', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 20, label: '20.1. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 21, label: '21.1. čtvrtek', text: 'MVDr. Zuzana Richterová' },
+        { day: 22, label: '22.1. pátek', text: 'MVDr. Jan Šíma' },
+        { day: 23, label: '23.1. sobota', text: 'MVDr. Jan Šíma' },
+        { day: 24, label: '24.1. neděle', text: 'zavřeno', closed: true },
+        { day: 25, label: '25.1. pondělí', text: 'MVDr. Zuzana Richterová' },
+        { day: 26, label: '26.1. úterý', text: 'MVDr. Jan Šíma' },
+        { day: 27, label: '27.1. středa', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 28, label: '28.1. čtvrtek', text: 'MVDr. Jan Šíma, MVDr. Adriana Kopecká' },
+        { day: 29, label: '29.1. pátek', text: 'MVDr. Zuzana Richterová' },
+        { day: 30, label: '30.1. sobota', text: 'MVDr. Zuzana Richterová' },
+        { day: 31, label: '31.1. neděle', text: 'zavřeno', closed: true }
+      ]
+    };
+
+    function getPragueNow() {
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Prague',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        weekday: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).formatToParts(now);
+
+      const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+      return {
+        year: Number(map.year),
+        month: Number(map.month),
+        day: Number(map.day),
+        monthKey: `${map.year}-${map.month}`,
+        weekday: map.weekday,
+        minutes: Number(map.hour) * 60 + Number(map.minute)
+      };
+    }
+
+    function updateLiveStatus() {
+      const p = getPragueNow();
+      const dot = document.getElementById('live-status-dot');
+      const label = document.getElementById('live-status-label');
+      const sub = document.getElementById('live-status-sub');
+      const docEl = document.getElementById('today-doctor');
+
+      const todayRow = (ROSTER_DATA[p.monthKey] || []).find(r => r.day === p.day);
+      if (todayRow) {
+        docEl.textContent = todayRow.text.replace('\n', ' · ');
+      } else {
+        docEl.textContent = 'Dle aktuálního rozpisu';
+      }
+
+      if (todayRow && todayRow.closed) {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-muted shrink-0';
+        label.textContent = 'Dnes máme zavřeno';
+        sub.textContent = 'Pro urgentní případy volejte pohotovost: +420 777 305 437';
+        return;
+      }
+
+      const isSat = p.weekday === 'Sat';
+      const isSun = p.weekday === 'Sun';
+
+      if (isSun) {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-muted shrink-0';
+        label.textContent = 'Dnes máme zavřeno';
+        sub.textContent = 'V neděli neordinujeme · pohotovost po domluvě: +420 777 305 437';
+      } else if (isSat) {
+        if (p.minutes >= 8 * 60 && p.minutes < 11 * 60) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0';
+          label.textContent = 'Právě ordinujeme (sobota)';
+          sub.textContent = 'Dnes otevřeno do 11:00';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-muted shrink-0';
+          label.textContent = 'Mimo ordinační hodiny';
+          sub.textContent = 'Sobotní ordinace: 8:00–11:00 · pohotovost: +420 777 305 437';
+        }
+      } else {
+        if ((p.minutes >= 9 * 60 && p.minutes < 11 * 60) || (p.minutes >= 14 * 60 && p.minutes < 19 * 60)) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0';
+          label.textContent = 'Právě ordinujeme';
+          sub.textContent = p.minutes < 11 * 60 ? 'Dopolední ordinace do 11:00 (odpoledne 14:00–19:00)' : 'Odpolední ordinace do 19:00';
+        } else if (p.minutes >= 11 * 60 && p.minutes < 14 * 60) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-amber-600 shrink-0';
+          label.textContent = 'Operační pauza (11:00–14:00)';
+          sub.textContent = 'Probíhají operace · běžné pacienty přijímáme od 14:00';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-muted shrink-0';
+          label.textContent = 'Mimo ordinační hodiny';
+          sub.textContent = 'Ordinační hodiny Po–Pá 9:00–11:00 a 14:00–19:00';
+        }
+      }
+    }
+
+    // Schedule Renderer
+    const pragueNow = getPragueNow();
+    let activeMonth = ROSTER_DATA[pragueNow.monthKey] ? pragueNow.monthKey : '2026-12';
+    let activeDoctor = 'all';
+
+    function renderSchedule() {
+      const container = document.getElementById('schedule-list');
+      const rows = (ROSTER_DATA[activeMonth] || []).filter(item => {
+        if (activeDoctor === 'all') return true;
+        return item.text.includes(activeDoctor);
+      });
+
+      if (!rows.length) {
+        container.innerHTML = '<div class="px-6 py-8 text-center text-muted">Pro zvoleného lékaře nejsou v tomto měsíci vypsány žádné služby.</div>';
+        return;
+      }
+
+      container.innerHTML = rows.map(item => {
+        const isToday = activeMonth === pragueNow.monthKey && item.day === pragueNow.day;
+        const rowBg = isToday
+          ? 'bg-[#EEF4EE]'
+          : item.closed
+            ? 'bg-canvas/70 text-muted'
+            : 'bg-surface hover:bg-canvas/50';
+
+        const lines = item.text.split('\n').map(l => `<div>${l}</div>`).join('');
+        const todayBadge = isToday
+          ? '<span class="ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-brand text-white">Dnes</span>'
+          : '';
+
+        return `
+          <div class="grid grid-cols-12 items-center px-4 sm:px-6 py-3.5 transition-colors ${rowBg}">
+            <div class="col-span-5 sm:col-span-4 font-medium ${item.closed ? 'text-muted' : 'text-ink'} flex items-center flex-wrap gap-1">
+              <span>${item.label}</span>
+              ${todayBadge}
+            </div>
+            <div class="col-span-7 sm:col-span-8 ${item.closed ? 'text-muted italic' : 'text-ink font-medium'} leading-relaxed">
+              ${lines}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.month-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeMonth = btn.dataset.month;
+        document.querySelectorAll('.month-tab').forEach(t => {
+          const active = t.dataset.month === activeMonth;
+          t.className = `month-tab px-4 py-2 rounded-lg text-sm font-semibold transition-colors ${
+            active ? 'bg-surface text-ink shadow-sm' : 'text-muted hover:text-ink'
+          }`;
+        });
+        renderSchedule();
+      });
+    });
+
+    document.querySelectorAll('.doc-filter').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeDoctor = btn.dataset.doctor;
+        document.querySelectorAll('.doc-filter').forEach(b => {
+          const active = b.dataset.doctor === activeDoctor;
+          b.className = `doc-filter px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ${
+            active ? 'border-brand bg-brand text-white' : 'border-borderline bg-surface text-ink hover:bg-sageband'
+          }`;
+        });
+        renderSchedule();
+      });
+    });
+
+    // Mobile Menu
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      const hidden = mobileMenu.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', String(!hidden));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Poster Lightbox Modal
+    const modal = document.getElementById('poster-modal');
+    const modalImg = document.getElementById('poster-modal-img');
+    const modalTitle = document.getElementById('poster-modal-title');
+    const modalClose = document.getElementById('poster-modal-close');
+
+    document.querySelectorAll('.poster-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        modalImg.src = btn.dataset.poster;
+        modalImg.alt = btn.dataset.title;
+        modalTitle.textContent = btn.dataset.title;
+        modal.classList.remove('hidden');
+      });
+    });
+    const closeModal = () => modal.classList.add('hidden');
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // Initialize
+    updateLiveStatus();
+    renderSchedule();
+  </script>
+</body>
+</html>
